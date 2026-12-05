@@ -1,0 +1,12 @@
+# 知识资产声明 —— cordis-snake 仓（S4 收尾：最小声明，README 即唯一资产）
+schema: pkm/entry/v0
+repo: cordis-snake
+role: 用 **Cordis** 元框架（DeepSeek Harness 同款运行时内核）把贪吃蛇实现成一个
+owner: SIWPAN
+assets:
+  - path: README.md
+    kind: record
+    freshness: never
+    expires: never
+knowledge:
+  toolkit: none
